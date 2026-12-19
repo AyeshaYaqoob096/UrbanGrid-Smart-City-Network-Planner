@@ -1,7 +1,6 @@
 # UrbanGrid – Smart City Network Planner
 
 **Course:** Data Structures Lab (CS 216L)
-
 **Language:** Java  
 **IDE:** Eclipse
 
