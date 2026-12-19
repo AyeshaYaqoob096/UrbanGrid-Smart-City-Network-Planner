@@ -111,22 +111,3 @@ The file `data/city.txt` contains:
 | Dijkstra | Depends on implementation |
 | Floyd-Warshall | O(V³) |
 
-## Graph Picture
-
-
-## Output Screenshots
-
-1. Location Directory
-2. City Map
-3. Network Check
-4. Fibre Network Planner
-5. Emergency Dispatch
-6. Fire Station Planner
-
-## Important Notes
-
-- All roads are undirected and have positive distances.
-- Road distances are measured in kilometers.
-- A newly added location has no roads until connections are added.
-- Deleting a location also removes its connected roads.
-
